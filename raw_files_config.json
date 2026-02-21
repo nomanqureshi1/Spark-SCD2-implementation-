@@ -1,0 +1,32 @@
+{
+  "raw_files": [
+    {
+      "source": "raw",
+      "path": "abfss://rawdata@fordatabricks111.dfs.core.windows.net/customers",
+      "table": "bronze_customers",
+      "format": "csv",
+      "header": true,
+      "inferSchema": true,
+      "checkpoint": "abfss://rawdata@fordatabricks111.dfs.core.windows.net/_checkpoints/customers/"
+
+    },
+    {
+      "source": "raw",
+      "path": "abfss://rawdata@fordatabricks111.dfs.core.windows.net/products",
+      "table": "bronze_products",
+      "format": "csv",
+      "header": true,
+      "inferSchema": true,
+      "checkpoint": "abfss://rawdata@fordatabricks111.dfs.core.windows.net/_checkpoints/products/"
+    },
+    {
+      "source": "raw",
+      "path": "abfss://rawdata@fordatabricks111.dfs.core.windows.net/sales",
+      "table": "bronze_sales",
+      "format": "csv",
+      "header": true,
+      "inferSchema": true,
+      "checkpoint": "abfss://rawdata@fordatabricks111.dfs.core.windows.net/_checkpoints/sales/"
+    }
+  ]
+}
